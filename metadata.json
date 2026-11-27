@@ -1,0 +1,6 @@
+{
+  "name": "BLACKZONE.exe — THE LAST FRONTIER",
+  "description": "Modern Military Tactical Third-Person Shooter RPG with 100 Warzone Sectors, 5 Operator Classes, Procedural 3D Combat, and Armory Crafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
